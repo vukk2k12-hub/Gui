@@ -1,0 +1,2369 @@
+-- Được tạo bởi .ftgs
+-- Github: https://github.com/Footagesus
+
+trả về {
+    Bảng ảnh động = {
+        ["1"] = "rbxassetid://133454478968909",
+        ["2"] = "rbxassetid://72981277089259",
+        ["3"] = "rbxassetid://73688247122068",
+        ["4"] = "rbxassetid://81914421960723",
+        ["5"] = "rbxassetid://86699749765447",
+        ["6"] = "rbxassetid://120220597097660",
+        ["7"] = "rbxassetid://72166980445410",
+        ["8"] = "rbxassetid://101990875962066",
+    },
+    Biểu tượng = {
+        khả năng truy cập = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(0, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["accessibility-unread"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(128, 0),
+            ImageRectSize = Vector2.new(128, 128),
+            Các phần = {
+                [1] = "accessibility-unread2",
+            },
+        },
+        ["accessibility-unread2"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(256, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["acronym-api"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(384, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["acronym-csv"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(512, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["acronym-gif"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(640, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["acronym-http"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(768, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["acronym-isr"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(896, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["acronym-jpg"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(0, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["acronym-js"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(128, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["acronym-json"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(256, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["acronym-markdown"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(384, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["acronym-page"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(512, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["acronym-ppr"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(640, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["acronym-svg"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(768, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["acronym-ts"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(896, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["alignment-center"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(0, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["alignment-left"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(128, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["alignment-right"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(256, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        alpha = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(384, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        phân tích = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(512, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        neo = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(640, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        api = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(768, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        archive = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(896, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["arrow-circle-down"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(0, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["arrow-circle-left"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(128, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["arrow-circle-right"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(256, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["arrow-circle-up"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(384, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["mũi tên chéo"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(512, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["mũi tên xuống"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(640, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["mũi tên xuống trái"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(768, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["mũi tên xuống bên phải"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(896, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["arrow-globe"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(0, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["mũi tên trái"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(128, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["mũi tên trái phải"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(256, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["arrow-move"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(384, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["arrow-move-unread"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(512, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["mũi tên phải"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(640, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["mũi tên lên"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(768, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["arrow-up-diagonal-scale"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(896, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["mũi tên lên xuống"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(0, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["mũi tên lên trái"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(128, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["mũi tên lên bên phải"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(256, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["mũi tên lên bên phải nhỏ"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(384, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        phím backspace = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(512, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["biểu đồ cột"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(640, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        chuông = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(768, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["bell-off"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(896, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["blend-mode"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(0, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        blob = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(128, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["book-closed"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(256, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["book-open"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(384, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        dấu trang = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(512, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        hộp = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(640, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["branch-minus"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(768, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["branch-plus"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(896, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        cặp tài liệu = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(0, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["browser-arc"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(128, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["browser-brave"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(256, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["browser-chrome"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(384, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["browser-edge"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(512, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["browser-firefox"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(640, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["browser-opera"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(768, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["browser-safari"] = {
+            Hình ảnh = 1,
+            ImageRectPosition = Vector2.new(896, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        lỗi = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(0, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        tòa nhà = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(128, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        máy tính = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(256, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        lịch = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(384, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        camera = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(512, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        giỏ hàng = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(640, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chart-activity"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(768, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chart-bar-middle"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(896, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chart-bar-peak"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(0, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chart-bar-random"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(128, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chart-pie"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(256, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chart-trending-down"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(384, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chart-trending-up"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(512, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        kiểm tra = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(640, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["check-circle"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(768, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["check-circle-fill"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(896, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["check-square"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(0, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chevron-circle-down"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(128, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chevron-circle-down-fill"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(256, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chevron-circle-left"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(384, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chevron-circle-left-fill"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(512, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chevron-circle-right"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(640, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chevron-circle-right-fill"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(768, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chevron-circle-up"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(896, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chevron-circle-up-fill"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(0, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chevron-double-down"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(128, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chevron-double-left"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(256, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chevron-double-right"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(384, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chevron-double-up"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(512, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chevron-down"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(640, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chevron-down-small"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(768, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chevron-left"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(896, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chevron-left-small"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(0, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chevron-right"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(128, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chevron-right-small"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(256, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chevron-up"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(384, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["chevron-up-small"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(512, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        clipboard = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(640, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        đồng hồ = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(768, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["clock-dashed"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(896, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["clock-rewind"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(0, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["clock-small"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(128, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["closed-captions"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(256, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        đám mây = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(384, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["cloud-download"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(512, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["cloud-upload"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(640, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        mã = ​​{
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(768, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["code-block"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(896, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["code-bracket"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(0, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["code-wrap"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(128, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        codepen = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(256, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        tiền xu = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(384, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        lệnh = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(512, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        la bàn = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(640, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        kết nối = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(768, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        copy = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(896, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["corner-down-left"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(0, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["corner-down-right"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(128, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["corner-left-down"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(256, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["corner-left-up"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(384, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["corner-right-down"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(512, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["corner-right-up"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(640, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["corner-up-left"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(768, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["corner-up-right"] = {
+            Hình ảnh = 2,
+            ImageRectPosition = Vector2.new(896, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        cpu = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(0, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["thẻ tín dụng"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(128, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        crop = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(256, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        dấu chéo = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(384, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["cross-circle"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(512, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["cross-circle-fill"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(640, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["cross-small"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(768, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        crosshair = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(896, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        con trỏ = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(0, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["cursor-click"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(128, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["data-point"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(256, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["data-point-low"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(384, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["data-point-medium"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(512, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        cơ sở dữ liệu = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(640, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        delta = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(768, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["desktop-device"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(896, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["device-alternate"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(0, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        hiển thị = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(128, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        dollar = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(256, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["dollar-fill"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(384, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        Tải xuống = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(512, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        giọt nước = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(640, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        cạnh = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(768, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["edge-config"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(896, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        email = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(0, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        phong bì = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(128, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        external = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(256, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["external-small"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(384, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        mắt = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(512, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["eye-dashed"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(640, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["eye-off"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(768, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["face-happy"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(896, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["face-plus"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(0, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["face-sad"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(128, 512),
+            ImageRectSize = Vector2.new(128, 128),
+            Các phần = {
+                [1] = "face-sad2",
+            },
+        },
+        ["face-sad2"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(256, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["face-smile"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(384, 512),
+            ImageRectSize = Vector2.new(128, 128),
+            Các phần = {
+                [1] = "face-smile2",
+            },
+        },
+        ["face-smile2"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(512, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["face-unhappy"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(640, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        tập tin = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(768, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["file-text"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(896, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["file-zip"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(0, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        bộ lọc = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(128, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        dấu vân tay = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(256, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["firewall-check"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(384, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["firewall-globe"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(512, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        cờ = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(640, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["flag-priority"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(768, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["đĩa mềm"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(896, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["folder-closed"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(0, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["folder-minus"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(128, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["folder-open"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(256, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["folder-plus"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(384, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        chân trang = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(512, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["forward10-seconds"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(640, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        điểm tựa = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(768, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        toàn màn hình = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(896, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["fullscreen-close"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(0, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["function"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(128, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["function-edge"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(256, 896),
+            ImageRectSize = Vector2.new(128, 128),
+            Các phần = {
+                [1] = "function-edge2",
+            },
+        },
+        ["function-edge-color"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(512, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["function-edge2"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(384, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["function-go"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(640, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["function-middleware"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(768, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["function-node"] = {
+            Hình ảnh = 3,
+            ImageRectPosition = Vector2.new(896, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["function-python"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(0, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["function-rectangle"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(128, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["function-rectangle-fill"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(256, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["function-ruby"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(384, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["function-square"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(512, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        đồng hồ đo = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(640, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["git-branch"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(768, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["git-commit"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(896, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["git-merge"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(0, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["git-pull-request"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(128, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        quả cầu = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(256, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["globe-box"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(384, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        gps = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(512, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["grid-masonry"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(640, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["grid-square"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(768, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        hash = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(896, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        tiêu đề = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(0, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        tai nghe = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(128, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        trái tim = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(256, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["heart-fill"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(384, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        home = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(512, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        móc = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(640, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        hình ảnh = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(768, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        hộp thư đến = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(896, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["hộp thư đến chưa đọc"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(0, 384),
+            ImageRectSize = Vector2.new(128, 128),
+            Các phần = {
+                [1] = "inbox-unread2",
+            },
+        },
+        ["inbox-unread2"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(128, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        thông tin = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(256, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["information-fill"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(384, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["information-fill-small"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(512, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        kiểm tra = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(640, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        hóa đơn = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(768, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        isr = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(896, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        khóa = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(0, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["key-old"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(128, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        kv = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(256, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        lambda = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(384, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["lambda-rectangle"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(512, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["lambda-rectangle-fill"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(640, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        các lớp = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(768, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        bố cục = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(896, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["layout-dashed"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(0, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["layout-shift"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(128, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["layout-shift-unread"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(256, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ống kính = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(384, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        phao cứu sinh = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(512, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        tia sét = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(640, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["line-chart"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(768, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        liên kết = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(896, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        liên kết = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(0, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        linkedin = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(128, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["list-ordered"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(256, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["list-unordered"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(384, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["loader-circle"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(512, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        vị trí = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(640, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["khóa đóng"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(768, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["khóa đóng nhỏ"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(896, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["khóa mở"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(0, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-amex"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(128, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-angular-color"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(256, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-astro"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(384, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-azure"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(512, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-azure-devops"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(640, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-bitbucket-color"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(768, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-checkly"] = {
+            Hình ảnh = 4,
+            ImageRectPosition = Vector2.new(896, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-contentful"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(0, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-data-dog"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(128, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-discord"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(256, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-ember"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(384, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-facebook"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(512, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-facebook-messenger"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(640, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-figma"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(768, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-gatsby"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(896, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-geist"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(0, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-github"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(128, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-gitlab"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(256, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-google"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(384, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-google-cloud-platform"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(512, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-hugo"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(640, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-hyper"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(768, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-linear"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(896, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-mastercard"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(0, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-meta"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(128, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-new-relic"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(256, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-next"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(384, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-node"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(512, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-nuxt"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(640, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-open-ai"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(768, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-python"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(896, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-react"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(0, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-reddit"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(128, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-remix"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(256, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-rust"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(384, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-sanity"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(512, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-slack"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(640, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-slack-color"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(768, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-solid"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(896, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-splitbee"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(0, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-svelte"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(128, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-turbopack"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(256, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-turborepo"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(384, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-twitter-x"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(512, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-v0"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(640, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-vercel"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(768, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-vercel-api"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(896, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-vercel-circle"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(0, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-vercel-fill"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(128, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-visa"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(256, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-vite"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(384, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-vue"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(512, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-whatsapp"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(640, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["logo-y-combinator"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(768, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        đăng xuất = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(896, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        nhật ký = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(0, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["kính lúp"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(128, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["kính lúp trừ"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(256, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["kính lúp cộng"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(384, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["kính lúp nhỏ"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(512, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        menu = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(640, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["menu-alt"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(768, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["menu-alt-unread"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(896, 768),
+            ImageRectSize = Vector2.new(128, 128),
+            Các phần = {
+                [1] = "menu-alt-unread2",
+            },
+        },
+        ["menu-alt-unread2"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(0, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        thông báo = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(128, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        micro = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(256, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["microphone-off"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(384, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        middleware = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(512, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        dấu trừ = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(640, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["minus-circle"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(768, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["minus-square-small"] = {
+            Hình ảnh = 5,
+            ImageRectPosition = Vector2.new(896, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        giám sát = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(0, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        monorepo = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(128, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        mặt trăng = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(256, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["moon-alternate"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(384, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["more-horizontal"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(512, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["more-vertical"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(640, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        nhạc = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(768, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["musical-notes"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(896, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["network-device"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(0, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        sổ tay = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(128, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ghi chú = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(256, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        thông báo = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(384, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        tùy chọn = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(512, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["paper-airplane"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(640, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        kẹp giấy = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(768, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        tạm dừng = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(896, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        bút = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(0, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        bút chì = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(128, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["pencil-edit"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(256, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        phần trăm = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(384, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        điện thoại = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(512, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["phone-device"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(640, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["hình ảnh trong hình ảnh"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(768, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        pin = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(896, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        chơi = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(0, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["play-fill"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(128, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        dấu cộng = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(256, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["plus-circle"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(384, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["plus-square-small"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(512, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        postgres = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(640, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        power = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(768, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["preview-document"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(896, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["preview-eye"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(0, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        lăng kính = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(128, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["prism-color"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(256, 512),
+            ImageRectSize = Vector2.new(128, 128),
+            Các phần = {
+                [1] = "prism-color2",
+            },
+        },
+        ["prism-color2"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(384, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        câu đố = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(512, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        câu hỏi = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(640, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["question-fill"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(768, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["làm mới theo chiều kim đồng hồ"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(896, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["làm mới ngược chiều kim đồng hồ"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(0, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        kho lưu trữ = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(128, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["rewind10-seconds"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(256, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        robot = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(384, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["xoay theo chiều kim đồng hồ"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(512, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["xoay ngược chiều kim đồng hồ"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(640, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        tuyến đường = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(768, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        router = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(896, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        rss = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(0, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["kết nối an toàn"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(128, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        serverless = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(256, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        máy chủ = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(384, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["settings-gear"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(512, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["settings-gear-fill"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(640, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["settings-slider"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(768, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["settings-sliders"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(896, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        chia sẻ = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(0, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        shareplay = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(128, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        tấm chắn = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(256, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["shield-check"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(384, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["shield-globe"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(512, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["shield-off"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(640, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["shield-small"] = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(768, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        shift = {
+            Hình ảnh = 6,
+            ImageRectPosition = Vector2.new(896, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["sidebar-left"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(0, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["sidebar-right"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(128, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["đăng nhập"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(256, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["skip-back"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(384, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["skip-back-fill"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(512, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["skip-forward"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(640, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["skip-forward-fill"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(768, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        gạch chéo = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(896, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["slash-back"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(0, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["slash-forward"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(128, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["sort-ascending"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(256, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["sort-descending"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(384, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        khoảng trắng = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(512, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        lấp lánh = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(640, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        loa = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(768, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["speaker-fill"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(896, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["speaker-off"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(0, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["speaker-off-fill"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(128, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["speaker-volume-loud"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(256, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["speaker-volume-loud-fill"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(384, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["speaker-volume-quiet"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(512, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["speaker-volume-quiet-fill"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(640, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ngôi sao = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(768, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["star-fill"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(896, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        trạng thái = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(0, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["status-small"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(128, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        dừng = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(256, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["stop-circle"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(384, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["stop-fill"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(512, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        đồng hồ bấm giờ = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(640, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["stopwatch-fast"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(768, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["stopwatch-unread"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(896, 384),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        cửa hàng = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(0, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        mặt trời = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(128, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["sun-alternate"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(256, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        tab = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(384, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["tablet-device"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(512, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        tab = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(640, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        thẻ = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(768, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        target = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(896, 512),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        thiết bị đầu cuối = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(0, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["cửa sổ thiết bị đầu cuối"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(128, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["text-bold"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(256, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["text-format"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(384, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["text-heading"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(512, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["text-italic"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(640, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["text-strikethrough"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(768, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["text-title"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(896, 640),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["text-uppercase"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(0, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["ngón tay cái hướng xuống"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(128, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["ngón tay cái hướng lên"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(256, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["toggle-off"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(384, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["toggle-off-alt"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(512, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["toggle-off-alt-unread"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(640, 768),
+            ImageRectSize = Vector2.new(128, 128),
+            Các phần = {
+                [1] = "toggle-off-alt-unread2",
+            },
+        },
+        ["toggle-off-alt-unread2"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(768, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["toggle-on"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(896, 768),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["toggle-on-alt"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(0, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["toggle-on-alt-unread"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(128, 896),
+            ImageRectSize = Vector2.new(128, 128),
+            Các phần = {
+                [1] = "toggle-on-alt-unread2",
+            },
+        },
+        ["toggle-on-alt-unread2"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(256, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        thanh công cụ = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(384, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        thùng rác = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(512, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        người dùng = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(640, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["user-check"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(768, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["user-cross"] = {
+            Hình ảnh = 7,
+            ImageRectPosition = Vector2.new(896, 896),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["user-minus"] = {
+            Hình ảnh = 8,
+            ImageRectPosition = Vector2.new(0, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["user-plus"] = {
+            Hình ảnh = 8,
+            ImageRectPosition = Vector2.new(128, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["màn hình người dùng"] = {
+            Hình ảnh = 8,
+            ImageRectPosition = Vector2.new(256, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["user-settings"] = {
+            Hình ảnh = 8,
+            ImageRectPosition = Vector2.new(384, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        người dùng = {
+            Hình ảnh = 8,
+            ImageRectPosition = Vector2.new(512, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        biến = {
+            Hình ảnh = 8,
+            ImageRectPosition = Vector2.new(640, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        video = {
+            Hình ảnh = 8,
+            ImageRectPosition = Vector2.new(768, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        cảnh báo = {
+            Hình ảnh = 8,
+            ImageRectPosition = Vector2.new(896, 0),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["warning-fill"] = {
+            Hình ảnh = 8,
+            ImageRectPosition = Vector2.new(0, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        webcam = {
+            Hình ảnh = 8,
+            ImageRectPosition = Vector2.new(128, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["webcam-off"] = {
+            Hình ảnh = 8,
+            ImageRectPosition = Vector2.new(256, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        webhook = {
+            Hình ảnh = 8,
+            ImageRectPosition = Vector2.new(384, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        cửa sổ = {
+            Hình ảnh = 8,
+            ImageRectPosition = Vector2.new(512, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["window-globe"] = {
+            Hình ảnh = 8,
+            ImageRectPosition = Vector2.new(640, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["window-variable"] = {
+            Hình ảnh = 8,
+            ImageRectPosition = Vector2.new(768, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        cờ lê = {
+            Hình ảnh = 8,
+            ImageRectPosition = Vector2.new(896, 128),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+        ["zero-config"] = {
+            Hình ảnh = 8,
+            ImageRectPosition = Vector2.new(0, 256),
+            ImageRectSize = Vector2.new(128, 128),
+        },
+    }
+}
