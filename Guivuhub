@@ -19,7 +19,7 @@ local v14 = v3.TouchEnabled and not v3.MouseEnabled
 local lib
 
 pcall(function()
-	lib = loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/Footagesus/Icons/main/Main-v2.lua"))()
+	lib = loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/vukk2k12-hub/Gui/refs/heads/main/Icon"))()
 	lib.SetIconsType("lucide")
 end)
 
