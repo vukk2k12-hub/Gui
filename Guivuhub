@@ -90,9 +90,9 @@ local function v24(p5, p6, p7, p8)
 end
 
 evenesce.__index = evenesce
-evenesce.WindowWidth = 800
-evenesce.WindowHeight = 500
-evenesce.SidebarWidth = 210
+evenesce.WindowWidth = 1000
+evenesce.WindowHeight = 625
+evenesce.SidebarWidth = 263
 evenesce.Theme = {
     Background = Color3.fromRGB(15, 18, 23),
     Sidebar = Color3.fromRGB(16, 19, 24),
@@ -159,7 +159,7 @@ evenesce.TouchShields = {}
 evenesce.SearchIndex = {}
 evenesce.Keybinds = {}
 evenesce.MenuKeybind = Enum.KeyCode.RightControl
-evenesce.UserScale = 1
+evenesce.UserScale = 1.25
 evenesce.Silent = false
 evenesce.NotifsHidden = false
 evenesce.WatermarkHidden = false
